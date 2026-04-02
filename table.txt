@@ -1,0 +1,28 @@
+<table border="1">
+    <tr>
+        <th>No</th>
+        <th>Name</th>
+        <th>Surname</th>
+        <th>Delete</th>
+        <th>Edit</th>
+    </tr>
+    <% data.map((i,index)=> { %>
+        <tr>
+            <td>
+                <%= index + 1 %>
+            </td>
+            <td>
+                <%= i.name %>
+            </td>
+            <td>
+                <%= i.surname %>
+            </td>
+            <td>
+                <button><a href="/deleteData/<%= i._id %>">Delete</a></button>
+            </td>
+            <td>
+                <button><a href="/updateData/<%= i._id %>">Edit</a></button>
+            </td>
+        </tr>
+        <% }) %>
+</table>
